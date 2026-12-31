@@ -7,75 +7,13 @@
 
 ---
 
-### 👨‍💻 About me
+### 👨‍💻 About me & tech stack
 
-<table>
-<tr>
-<td width="48%" align="center" valign="middle">
-<pre>
-    -+*-. .........    :::=#%%*++-..
-    -+*-. ...... .     ---. -*###*=-
-    -+*-. .....   ..  -+--=::-****==:
-    -+*-. ...... .:=  ++: :-.-+=-:
-    -+*-. ...... .=#.:+**===-+#-
-    -+*-. ....... =+.=*%%*=-+*#:
-    :+*-. ....... :+-=*%%###+#*..=-
-    :+*-. ....... :+==*%%%%#*#*..=-
-    :+*-. ....... .+--+#%####%*..++=-.
-    :++-. ....... .---=+**#--*=.:+++-
-    :++-. ....... . :--=***++:   -+=:
-    :++-. .......   :-==++**==.  .-:
-    :=+-. .......  .:-==::-===-:.:
-    :=+:. ........ .::-=+=#%+: . .
-    :==:.......... ::.:=*+#%%+.
-    :==:    +.     :-.:=====+-. .
-    .-+==--=*=     -=-.=+=:
-   .-+##%###+=-.   =+= :=++=.      .
-  .+#*#**##*+==-:  ++=: :-:::.
-..+#**#####*+++==-:====:
--*##*++*****++++=+=----::
-=+*%+-+**####**+++++=-:
-</pre>
-</td>
-<td width="52%" valign="middle">
-
-**Name:** Shehan Kavishka<br>
-**Role:** Full-Stack Engineer<br>
-**Location:** Hikkaduwa, Sri Lanka 🇱🇰<br>
-**Education:** Open University of Sri Lanka — BSE(Hons)<br>
-**Work:** [Thambapanni IT Solutions](https://thambapanniitsolutions.lk)<br>
-**Languages:** JavaScript, TypeScript, Java, HTML, CSS, SQL<br>
-**Focus:** SaaS, POS, ERP, LMS, AI-powered products<br>
-**Infrastructure:** VPS, Nginx, Docker, PM2, Linux, SSL
-
-</td>
-</tr>
-</table>
-
-### 🧰 Tech I work with
-
-**Frontend**
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
-
-**Backend & data**
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-
-**Infra & tooling**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat&logo=pm2&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
+  <img alt="Terminal-style card with an ASCII portrait. Shehan Kavishka, Full-Stack Engineer in Hikkaduwa, Sri Lanka. BSE(Hons), Open University of Sri Lanka. Works at Thambapanni IT Solutions. Focus: SaaS, POS, ERP, LMS and AI-powered products. Tech stack: JavaScript, TypeScript, Java, HTML, CSS, SQL, Next.js, React, Vue.js, Tailwind CSS, Three.js, Node.js, NestJS, PostgreSQL, MySQL, Prisma, Linux, VPS, Nginx, SSL, Docker, PM2, Electron, Git." src="dark_mode.svg" width="100%">
+</picture>
 
 ---
 
