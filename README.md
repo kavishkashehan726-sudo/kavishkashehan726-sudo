@@ -60,6 +60,9 @@
 *Most client work lives in private repositories. Here's what's public:*
 
 - 🎓 **[edu-orbit-lms](https://github.com/kavishkashehan726-sudo/edu-orbit-lms)** — a student-life dashboard (study planner, Pomodoro timer, GPA calculator, Vue 3 forum, wellness tracker) in vanilla HTML/CSS/JS, no build step · [Live demo](https://kavishkashehan726-sudo.github.io/edu-orbit-lms/)
+- 🏡 **[Dwello](https://github.com/kavishkashehan726-sudo/dwello)** — a Laravel real estate listing website
+- ♻️ **[Loop](https://github.com/kavishkashehan726-sudo/loop)** — a waste management and recycling app for Sri Lankan households, built with React Native
+- 🎨 **[PhotoCraft](https://github.com/kavishkashehan726-sudo/photocraft)** — an open-source, clean-room reimplementation of Adobe Photoshop in pure Rust
 - 🏝️ **[vyona-villa](https://github.com/kavishkashehan726-sudo/vyona-villa)** — direct-booking site for a boutique villa in Weligama, with an interactive Three.js scene and a custom GLSL water shader
 
 ---
