@@ -9,15 +9,48 @@
 
 ### 👨‍💻 About me
 
-- 🏢 Full-stack developer at **[Thambapanni IT Solutions](https://thambapanniitsolutions.lk)**
-- 🎓 Undergraduate at **The Open University of Sri Lanka** | BSE(Hons)
-- 🛠️ I ship **multi-tenant SaaS platforms, POS & ERP systems, LMS portals and internal business tools** — mostly Next.js + NestJS + PostgreSQL
-- 🚢 I don't stop at `git push`: I deploy and maintain the servers too — VPS provisioning, nginx, PM2/systemd, Docker, SSL and uptime for **15+ live production sites**
-- 🤝 Delivered work for Sri Lankan clients including **Maliban**, hospitals, restaurants, law firms and education providers
-- 🌱 Currently exploring **AI-powered products** — voice-first learning apps, Gemini-driven automation and interactive 3D web experiences
-- 🤖 And I am a developer with 1.5 years experiences of prompt engineering and developing professional software using AI
+<table>
+<tr>
+<td width="48%" align="center" valign="middle">
+<pre>
+    -+*-. .........    :::=#%%*++-..
+    -+*-. ...... .     ---. -*###*=-
+    -+*-. .....   ..  -+--=::-****==:
+    -+*-. ...... .:=  ++: :-.-+=-:
+    -+*-. ...... .=#.:+**===-+#-
+    -+*-. ....... =+.=*%%*=-+*#:
+    :+*-. ....... :+-=*%%###+#*..=-
+    :+*-. ....... :+==*%%%%#*#*..=-
+    :+*-. ....... .+--+#%####%*..++=-.
+    :++-. ....... .---=+**#--*=.:+++-
+    :++-. ....... . :--=***++:   -+=:
+    :++-. .......   :-==++**==.  .-:
+    :=+-. .......  .:-==::-===-:.:
+    :=+:. ........ .::-=+=#%+: . .
+    :==:.......... ::.:=*+#%%+.
+    :==:    +.     :-.:=====+-. .
+    .-+==--=*=     -=-.=+=:
+   .-+##%###+=-.   =+= :=++=.      .
+  .+#*#**##*+==-:  ++=: :-:::.
+..+#**#####*+++==-:====:
+-*##*++*****++++=+=----::
+=+*%+-+**####**+++++=-:
+</pre>
+</td>
+<td width="52%" valign="middle">
 
----
+**Name:** Shehan Kavishka<br>
+**Role:** Full-Stack Engineer<br>
+**Location:** Hikkaduwa, Sri Lanka 🇱🇰<br>
+**Education:** Open University of Sri Lanka — BSE(Hons)<br>
+**Work:** [Thambapanni IT Solutions](https://thambapanniitsolutions.lk)<br>
+**Languages:** JavaScript, TypeScript, Java, HTML, CSS, SQL<br>
+**Focus:** SaaS, POS, ERP, LMS, AI-powered products<br>
+**Infrastructure:** VPS, Nginx, Docker, PM2, Linux, SSL
+
+</td>
+</tr>
+</table>
 
 ### 🧰 Tech I work with
 
