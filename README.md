@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Shehan Kavishka</h1>
+<h1 align="center">Hi 👋, I'm <a href="https://kavishkashehan726-sudo.github.io/my-portfolio">Shehan Kavishka</a></h1>
 
 <p align="center">
   <b>Full-Stack Engineer · Hikkaduwa, Sri Lanka 🇱🇰</b><br>
