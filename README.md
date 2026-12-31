@@ -15,6 +15,14 @@
   <img alt="Terminal-style card with an ASCII portrait. Shehan Kavishka, Full-Stack Engineer in Hikkaduwa, Sri Lanka. BSE(Hons), Open University of Sri Lanka. Works at Thambapanni IT Solutions. Focus: SaaS, POS, ERP, LMS and AI-powered products. Tech stack: JavaScript, TypeScript, Java, HTML, CSS, SQL, Next.js, React, Vue.js, Tailwind CSS, Three.js, Node.js, NestJS, PostgreSQL, MySQL, Prisma, Linux, VPS, Nginx, SSL, Docker, PM2, Electron, Git." src="dark_mode.svg" width="100%">
 </picture>
 
+### 📊 GitHub stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="stats_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="stats_light.svg">
+  <img alt="GitHub stats card, updated daily: contributions, streak, activity breakdown, totals and top languages." src="stats_dark.svg" width="100%">
+</picture>
+
 ---
 
 ### 🚀 Things I've built
